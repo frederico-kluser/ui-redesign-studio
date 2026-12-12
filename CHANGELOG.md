@@ -7,23 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Versions are tagged as `v<MAJOR>.<MINOR>.<PATCH>` from `main`.
 - Entries are generated from [Conventional Commits](https://www.conventionalcommits.org/)
-  at release time (see `cliff.toml` and the release automation in `.github/workflows/`).
+  at release time (see `cliff.toml` and `.github/workflows/release-please.yml`).
 - Compare views: <https://github.com/frederico-kluser/ui-redesign-studio/compare/>
 
 ## [Unreleased]
 
-### Added
+## [0.1.0] - 2026-12-12
 
-- Example entry describing a new capability (from a `feat:` commit).
+### Features
+- ship the visual redesign studio skill ([e6a2944](https://github.com/frederico-kluser/ui-redesign-studio/commit/e6a2944))
 
-### Changed
+### Bug Fixes
+- finalize the review gallery for the first release (#1) ([70b354b](https://github.com/frederico-kluser/ui-redesign-studio/commit/70b354b))
 
-- Example entry describing a behaviour change (from a `fix:`/`refactor:` commit).
-
-### Fixed
-
-- Example entry describing a bug fix (from a `fix:` commit).
-
-<!--
-  [Unreleased]: https://github.com/frederico-kluser/ui-redesign-studio/compare/v0.1.0...HEAD
--->

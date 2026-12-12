@@ -4,7 +4,7 @@ description: Capture live app screens, generate three distinct visual redesign v
 license: Apache-2.0
 compatibility: Requires Node.js 24+ (or 26 LTS), Playwright browsers for screen capture, and an OPENROUTER_API_KEY with access to google/gemini-nano-banana-3; needs outbound HTTPS to openrouter.ai. Runs locally on Windows, macOS, or Linux; no system packages beyond Node and Python 3.11+.
 metadata:
-  version: "1.0.0"
+  version: "0.1.0"
   default-image-model: "google/gemini-nano-banana-3"
   hitl-mode: "local-http-with-static-fallback"
   owner: "kluser"
