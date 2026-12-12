@@ -1,0 +1,4 @@
+#!/usr/bin/env sh
+# .husky/pre-commit — local quality gate before the commit exists.
+# The CI pipeline is the final gate; this keeps obvious breakage out of history.
+npm run typecheck

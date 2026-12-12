@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Transferir · Orbit Finance</title>
+    <link rel="stylesheet" href="/styles/app.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <aside class="rail">
+        <div class="brand"><span class="brand-mark">OF</span> Orbit Finance</div>
+        <nav class="nav">
+          <a href="/">Visão geral</a>
+          <a href="/accounts">Contas</a>
+          <a href="/transfer" aria-current="page">Transferir</a>
+          <a href="/cards">Cartões</a>
+          <a href="/insights">Insights</a>
+          <a href="/settings">Configurações</a>
+        </nav>
+        <div class="rail-footer">Ambiente de demonstração<br />v3.4.1</div>
+      </aside>
+      <main class="content">
+        <div class="topbar">
+          <div>
+            <h1>Transferir</h1>
+            <p class="subtitle">Transferência entre contas ou para outra instituição</p>
+          </div>
+          <span class="pill">Limite diário restante: R$ 8.500,00</span>
+        </div>
+
+        <div class="grid grid-2">
+          <div class="card">
+            <h2 style="margin-bottom: 16px">Nova transferência</h2>
+            <form>
+              <div class="form-field">
+                <label for="origin">Conta de origem</label>
+                <select id="origin">
+                  <option>Conta corrente · R$ 42.380,55</option>
+                  <option>Poupança · R$ 118.200,00</option>
+                </select>
+              </div>
+              <div class="form-field">
+                <label for="destination">Conta de destino</label>
+                <select id="destination">
+                  <option>Banco Horizonte · Agência 0999</option>
+                  <option>Conta internacional · US$ 3.210,40</option>
+                </select>
+              </div>
+              <div class="form-field">
+                <label for="amount">Valor</label>
+                <input id="amount" value="R$ 1.250,00" />
+              </div>
+              <div class="form-field">
+                <label for="when">Data</label>
+                <select id="when">
+                  <option>Hoje · imediato</option>
+                  <option>Amanhã · agendado</option>
+                </select>
+              </div>
+              <div style="display: flex; gap: 12px; margin-top: 18px">
+                <button class="button primary" type="button">Revisar transferência</button>
+                <button class="button" type="button">Salvar como rascunho</button>
+              </div>
+            </form>
+          </div>
+
+          <div class="card">
+            <h2 style="margin-bottom: 12px">Resumo</h2>
+            <table>
+              <tbody>
+                <tr><td>Valor</td><td>R$ 1.250,00</td></tr>
+                <tr><td>Tarifa</td><td>R$ 0,00</td></tr>
+                <tr><td>Total</td><td>R$ 1.250,00</td></tr>
+                <tr><td>Saldo após</td><td>R$ 41.130,55</td></tr>
+              </tbody>
+            </table>
+            <p class="muted" style="margin-top: 14px">TED fora do horário bancário cai no próximo dia útil.</p>
+          </div>
+        </div>
+        <p class="footer-note">Comprovantes enviados para <span class="pii">ana.souza@example.com</span>.</p>
+      </main>
+    </div>
+  </body>
+</html>

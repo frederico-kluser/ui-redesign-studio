@@ -1,0 +1,27 @@
+@theme {
+  --color-canvas: #0b0e13;
+  --color-surface: #141922;
+  --color-text: #e8ecf4;
+  --color-accent: #5b8cff;
+  --radius-control: 12px;
+}
+
+:root {
+  --color-border: #232c3b;
+  --color-text-muted: #8b96a9;
+  --space-3: 16px;
+  --shadow-card: 0 18px 40px -32px rgba(0, 0, 0, 0.9);
+}
+
+body {
+  margin: 0;
+  background: var(--color-canvas);
+  color: var(--color-text);
+  font-family: "Segoe UI", Inter, system-ui, sans-serif;
+}
+
+.shell { display: grid; grid-template-columns: 232px 1fr; min-height: 100vh; }
+.rail { border-right: 1px solid var(--color-border); padding: 24px; }
+.card { background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius-control); padding: 16px; }
+.metrics, .cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.metric { font-size: 24px; font-variant-numeric: tabular-nums; }

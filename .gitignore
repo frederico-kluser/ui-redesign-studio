@@ -1,0 +1,31 @@
+# dependencies
+node_modules/
+package-lock.json.bak
+
+# session / runtime artifacts
+.redesign-session/
+redesign-handoff/
+screens-input/
+*.log
+logs/
+
+# secrets and captured auth state
+.env
+.env.*
+storageState.json
+**/storageState.json
+.secrets
+
+# playwright
+playwright-report/
+test-results/
+
+# os / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.research/
+
+# generated demo artifacts
+examples/demo-app/.captures/

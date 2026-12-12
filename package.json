@@ -1,0 +1,59 @@
+{
+  "name": "ui-redesign-studio",
+  "version": "1.0.0",
+  "description": "Agent Skill that captures every screen of an app, generates three AI redesign variants per screen with Google Nano Banana 3 on OpenRouter, curates them in a local review gallery and exports an actionable redesign handoff.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "bin": {
+    "ui-redesign-studio": "./scripts/cli.ts",
+    "urs": "./scripts/cli.ts"
+  },
+  "exports": {
+    ".": "./scripts/lib/index.ts"
+  },
+  "files": [
+    "SKILL.md",
+    "scripts",
+    "references",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "studio": "node scripts/cli.ts",
+    "prepare": "husky",
+    "test": "node --test --test-concurrency=1 tests",
+    "test:unit": "node --test --test-concurrency=1 tests/unit",
+    "typecheck": "tsc --noEmit",
+    "validate:skill": "node scripts/validate-skill.ts",
+    "demo": "node examples/demo-app/server.ts",
+    "e2e": "node examples/e2e.ts"
+  },
+  "keywords": [
+    "agent-skill",
+    "design",
+    "redesign",
+    "screenshots",
+    "playwright",
+    "openrouter",
+    "nano-banana",
+    "human-in-the-loop",
+    "handoff"
+  ],
+  "dependencies": {
+    "sharp": "^0.34.0"
+  },
+  "optionalDependencies": {
+    "playwright": "1.66.0"
+  },
+  "devDependencies": {
+    "@commitlint/cli": "^19.0.0",
+    "@commitlint/config-conventional": "^19.0.0",
+    "@types/node": "^24.0.0",
+    "husky": "^9.1.0",
+    "typescript": "^5.9.0"
+  }
+}

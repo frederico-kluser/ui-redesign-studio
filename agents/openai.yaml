@@ -1,0 +1,5 @@
+# Codex CLI parity: this skill spends money and captures screenshots, so it must
+# be invoked explicitly by the user even though Codex ignores
+# `disable-model-invocation` in SKILL.md.
+policy:
+  allow_implicit_invocation: false

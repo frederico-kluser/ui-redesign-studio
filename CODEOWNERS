@@ -1,0 +1,6 @@
+# CODEOWNERS — ui-redesign-studio
+#
+# Every change is reviewed by the maintainer before merge (see .github/rulesets).
+# Solo-maintainer repository: the owner below is the only required reviewer.
+
+*       @frederico-kluser

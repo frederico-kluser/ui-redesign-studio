@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "skill": "ui-redesign-studio",
+  "notes": "10 should-trigger and 10 near-miss queries. Run each 3x, compute trigger rate, pass at > 0.5. Keep a 60/40 train/validation split and never overfit to individual keywords.",
+  "positive": [
+    { "id": "p01", "query": "exporta todas as telas do meu app, cria 3 opções visuais de cada e gera a documentação só das aprovadas" },
+    { "id": "p02", "query": "quero modernizar a interface do meu dashboard React e ver alternativas antes de mexer no código" },
+    { "id": "p03", "query": "faz um redesign visual do meu app de finanças com curadoria, quero aprovar cada tela" },
+    { "id": "p04", "query": "captura screenshots de todas as rotas do Next.js e gera variações de estilo com Nano Banana no OpenRouter" },
+    { "id": "p05", "query": "preciso de um handoff de design com os arquivos exatos que devo alterar e instruções por tela" },
+    { "id": "p06", "query": "deixa esse sistema com cara de fintech moderna, mas só me mostra as opções primeiro" },
+    { "id": "p07", "query": "generate three visual variants of every screen and let me approve one per screen before coding" },
+    { "id": "p08", "query": "meu app tem 24 telas e o visual está inconsistente; quero unificar o design system e receber o guia de implementação" },
+    { "id": "p09", "query": "fotografa as telas do app React Native e propõe um novo visual mantendo os textos e a navegação" },
+    { "id": "p10", "query": "restyle this UI, show me options side by side, and export an implementation-ready package" }
+  ],
+  "negative": [
+    { "id": "n01", "query": "troca a cor do botão de login para azul", "why": "single CSS value, no capture or curation" },
+    { "id": "n02", "query": "cria um ícone PNG transparente para o menu", "why": "asset generation, not a UI redesign" },
+    { "id": "n03", "query": "faz o deploy do meu app na Vercel", "why": "deployment task" },
+    { "id": "n04", "query": "escreve um teste unitário para o componente Button", "why": "ordinary coding task" },
+    { "id": "n05", "query": "explica o que é design system", "why": "conceptual question" },
+    { "id": "n06", "query": "cria uma landing page nova do zero para o meu produto", "why": "greenfield design, there is no existing screen to capture" },
+    { "id": "n07", "query": "gera uma imagem de banner para o Instagram", "why": "marketing image generation" },
+    { "id": "n08", "query": "corrige o bug de layout no mobile do meu app", "why": "bug fix, not a redesign workflow" },
+    { "id": "n09", "query": "review do PR que muda o header", "why": "code review" },
+    { "id": "n10", "query": "quais modelos de imagem existem no OpenRouter?", "why": "information lookup, no pipeline" }
+  ]
+}

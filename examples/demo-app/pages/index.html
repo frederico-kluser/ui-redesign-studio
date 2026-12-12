@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Visão geral · Orbit Finance</title>
+    <link rel="stylesheet" href="/styles/app.css" />
+  </head>
+  <body>
+    <div id="page-skeleton" class="skeleton">carregando painel…</div>
+    <div class="shell">
+      <aside class="rail">
+        <div class="brand"><span class="brand-mark">OF</span> Orbit Finance</div>
+        <nav class="nav">
+          <a href="/" aria-current="page">Visão geral</a>
+          <a href="/accounts">Contas</a>
+          <a href="/transfer">Transferir</a>
+          <a href="/cards">Cartões</a>
+          <a href="/insights">Insights</a>
+          <a href="/settings">Configurações</a>
+        </nav>
+        <div class="rail-footer">Ambiente de demonstração<br />v3.4.1</div>
+      </aside>
+      <main class="content">
+        <div class="topbar">
+          <div>
+            <h1>Visão geral</h1>
+            <p class="subtitle">Sexta-feira, 12 de dezembro de 2026 · atualizado agora</p>
+          </div>
+          <div class="user-chip"><span class="avatar">AS</span> Ana Souza</div>
+        </div>
+
+        <div class="grid grid-4">
+          <div class="card">
+            <h2>Saldo disponível</h2>
+            <div class="metric">R$ 42.380,55</div>
+            <div class="muted">Conta corrente · final <span data-sensitive>8842</span></div>
+          </div>
+          <div class="card">
+            <h2>Recebido no mês</h2>
+            <div class="metric">R$ 18.200,00</div>
+            <div class="delta">+12,4% vs. novembro</div>
+          </div>
+          <div class="card">
+            <h2>Gasto no mês</h2>
+            <div class="metric">R$ 9.740,12</div>
+            <div class="delta negative">+3,1% vs. novembro</div>
+          </div>
+          <div class="card">
+            <h2>Limite de crédito</h2>
+            <div class="metric">R$ 12.000,00</div>
+            <div class="muted">R$ 3.420,00 em uso</div>
+          </div>
+        </div>
+
+        <h2 class="section-title">Movimentações recentes</h2>
+        <div class="card">
+          <table>
+            <thead>
+              <tr><th>Descrição</th><th>Categoria</th><th>Data</th><th>Valor</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Transferência recebida</td><td>Salário</td><td>12/12/2026</td><td class="amount-positive">+ R$ 8.400,00</td></tr>
+              <tr><td>Mercado Pinheiro</td><td>Alimentação</td><td>11/12/2026</td><td class="amount-negative">− R$ 412,90</td></tr>
+              <tr><td>Assinatura Orbit Plus</td><td>Assinaturas</td><td>10/12/2026</td><td class="amount-negative">− R$ 39,90</td></tr>
+              <tr><td>Pagamento de fatura</td><td>Cartão</td><td>09/12/2026</td><td class="amount-negative">− R$ 1.870,00</td></tr>
+              <tr><td>Reembolso de viagem</td><td>Viagem</td><td>08/12/2026</td><td class="amount-positive">+ R$ 620,00</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 class="section-title">Ações rápidas</h2>
+        <div class="card row" style="display: flex; gap: 12px">
+          <a class="button primary" href="/transfer">Transferir agora</a>
+          <button class="button">Pagar boleto</button>
+          <button class="button">Gerar extrato</button>
+        </div>
+        <p class="footer-note">Contato do titular: <span class="pii">ana.souza@example.com</span> · dados fictícios</p>
+      </main>
+    </div>
+    <script>
+      window.addEventListener('load', () => {
+        const skeleton = document.getElementById('page-skeleton');
+        setTimeout(() => skeleton && (skeleton.hidden = true), 180);
+      });
+    </script>
+  </body>
+</html>
