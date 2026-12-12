@@ -12,7 +12,7 @@ import { spawn } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import { existsSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs';
 import { createServer, type IncomingMessage, type Server, type ServerResponse } from 'node:http';
-import { basename, dirname, extname, join } from 'node:path';
+import { basename, dirname, extname, join, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import {
   arr,
@@ -133,6 +133,12 @@ runCli(async () => {
   if (str(parsed.values, 'static')) {
     const target = str(parsed.values, 'static');
     const absolute = target === 'true' ? layout.staticReviewFile : target;
+    const resolvedTarget = resolve(absolute);
+    if (!resolvedTarget.startsWith(`${layout.session}${sep}`) && resolvedTarget !== layout.staticReviewFile) {
+      logger.warn(
+        `static gallery written outside the session folder: relative images (./screens, ./variants) will not resolve. Prefer --static ${layout.staticReviewFile}`,
+      );
+    }
     const data = await buildGalleryData(layout.session, manifest, brief, loadDecisions(layout.decisionsFile), 'static');
     writeStaticGallery(absolute, data);
     logger.info(`static gallery: ${absolute}`);
