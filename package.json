@@ -25,8 +25,8 @@
   "scripts": {
     "studio": "node scripts/cli.ts",
     "prepare": "husky",
-    "test": "node --test --test-concurrency=1 tests",
-    "test:unit": "node --test --test-concurrency=1 tests/unit",
+    "test": "node --test --test-concurrency=1 \"tests/**/*.test.ts\"",
+    "test:unit": "node --test --test-concurrency=1 \"tests/unit/*.test.ts\"",
     "typecheck": "tsc --noEmit",
     "validate:skill": "node scripts/validate-skill.ts",
     "demo": "node examples/demo-app/server.ts",
