@@ -1,6 +1,6 @@
 {
   "name": "ui-redesign-studio",
-  "version": "1.0.0",
+  "version": "0.1.0",
   "description": "Agent Skill that captures every screen of an app, generates three AI redesign variants per screen with Google Nano Banana 3 on OpenRouter, curates them in a local review gallery and exports an actionable redesign handoff.",
   "license": "Apache-2.0",
   "type": "module",
