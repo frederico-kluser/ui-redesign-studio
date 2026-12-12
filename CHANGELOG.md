@@ -10,6 +10,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   at release time (see `cliff.toml` and the release automation in `.github/workflows/`).
 - Compare views: <https://github.com/frederico-kluser/ui-redesign-studio/compare/>
 
+## [1.1.0](https://github.com/frederico-kluser/ui-redesign-studio/compare/v1.0.0...v1.1.0) (2026-12-12)
+
+
+### Features
+
+* ship the visual redesign studio skill ([e6a2944](https://github.com/frederico-kluser/ui-redesign-studio/commit/e6a294429dc9f926462a3c8d265ed1666b8ded90))
+
+
+### Bug Fixes
+
+* polish gallery layout and guard static export path ([61550a5](https://github.com/frederico-kluser/ui-redesign-studio/commit/61550a51d0ff4a8fdca664813ba3501d4c4fee3a))
+
 ## [Unreleased]
 
 ### Added
