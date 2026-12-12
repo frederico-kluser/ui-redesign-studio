@@ -36,7 +36,7 @@
       "parameters": {
         "strict_required_status_checks_policy": true,
         "required_status_checks": [
-          { "context": "build" }
+          { "context": "build (24)" }
         ],
         "do_not_enforce_on_create": false
       }
