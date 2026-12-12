@@ -13,10 +13,13 @@
 
 name: Release Please
 
+# On-demand on purpose: a PR opened with the workflow token does NOT trigger
+# `pull_request` workflows, so an automatic release PR can never satisfy the
+# required `build (24)` status check of the main ruleset. Releases are prepared
+# through a normal branch/PR (which runs CI) and released with a tag; this
+# workflow can still be dispatched manually when the automation is wanted.
 on:
-  push:
-    branches:
-      - "main"
+  workflow_dispatch:
 
 # Privilégio mínimo; o elevado é declarado só no job que precisa dele.
 permissions:
