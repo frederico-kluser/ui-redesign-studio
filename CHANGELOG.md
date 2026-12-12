@@ -12,6 +12,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-12-12
+
+### Bug Fixes
+- run release-please on demand (#6) ([48a4fe9](https://github.com/frederico-kluser/ui-redesign-studio/commit/48a4fe9))
+- require the matrix build check context (#5) ([53e75d6](https://github.com/frederico-kluser/ui-redesign-studio/commit/53e75d6))
+- support esm commitlint configuration (#3) ([73979ab](https://github.com/frederico-kluser/ui-redesign-studio/commit/73979ab))
+
 ## [0.1.0] - 2026-12-12
 
 ### Features
