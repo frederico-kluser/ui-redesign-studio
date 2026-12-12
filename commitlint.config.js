@@ -6,7 +6,7 @@
 // rejected at commit time.
 //
 // Rules use the [level, applicable, value] form: 2 = error, 'always' = enforce.
-module.exports = {
+export default {
   // Start from the community-standard preset: type-enum, type-empty,
   // subject-empty, header-max-length, body-leading-blank, ...
   extends: ['@commitlint/config-conventional'],
